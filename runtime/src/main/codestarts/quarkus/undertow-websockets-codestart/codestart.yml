@@ -1,0 +1,9 @@
+name: undertow-websockets-codestart
+ref: undertow-websockets
+type: code
+tags: extension-codestart
+metadata:
+  title: Undertow WebSockets
+  description: Start coding with Undertow WebSockets
+#  path: /some-path
+  related-guide-section: https://docs.quarkiverse.io/quarkus-undertow-websockets/dev/index.html
