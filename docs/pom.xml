@@ -20,6 +20,11 @@
             <artifactId>quarkus-undertow-websockets-deployment</artifactId>
             <version>${project.version}</version>
         </dependency>
+        <dependency>
+            <groupId>io.quarkiverse.undertow-websockets</groupId>
+            <artifactId>quarkus-undertow-websockets-client-deployment</artifactId>
+            <version>${project.version}</version>
+        </dependency>
     </dependencies>
 
     <build>

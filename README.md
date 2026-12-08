@@ -2,26 +2,36 @@
 
 [![Version](https://img.shields.io/maven-central/v/io.quarkiverse.undertow-websockets/quarkus-undertow-websockets?logo=apache-maven&style=flat-square)](https://central.sonatype.com/artifact/io.quarkiverse.undertow-websockets/quarkus-undertow-websockets-parent)
 
-## Welcome to Quarkiverse!
+[Jakarta WebSocket](https://jakarta.ee/specifications/websocket/) support for Quarkus, based on Undertow.
 
-Congratulations and thank you for creating a new Quarkus extension project in Quarkiverse!
+This project provides two extensions:
 
-Feel free to replace this content with the proper description of your new project and necessary instructions how to use and contribute to it.
+- `io.quarkiverse.undertow-websockets:quarkus-undertow-websockets`: WebSocket server and client support
+- `io.quarkiverse.undertow-websockets:quarkus-undertow-websockets-client`: WebSocket client support only
 
-You can find the basic info, Quarkiverse policies and conventions in [the Quarkiverse wiki](https://github.com/quarkiverse/quarkiverse/wiki).
+These extensions used to be part of Quarkus itself, as `io.quarkus:quarkus-websockets` and `io.quarkus:quarkus-websockets-client`.
+See the [migration notes](https://docs.quarkiverse.io/quarkus-undertow-websockets/dev/migration.html) if you are coming from them.
 
-In case you are creating a Quarkus extension project for the first time, please follow [Building My First Extension](https://quarkus.io/guides/building-my-first-extension) guide.
-
-Other useful articles related to Quarkus extension development can be found under the [Writing Extensions](https://quarkus.io/guides/#writing-extensions) guide category on the [Quarkus.io](https://quarkus.io) website.
-
-Thanks again, good luck and have fun!
+If you don't need Jakarta WebSocket or Undertow, have a look at [WebSockets Next](https://quarkus.io/guides/websockets-next-tutorial), the modern WebSocket API of Quarkus.
 
 ## Documentation
 
-The documentation for this extension should be maintained as part of this repository and it is stored in the `docs/` directory.
+The documentation is available at <https://docs.quarkiverse.io/quarkus-undertow-websockets/dev/>.
 
-The layout should follow the [Antora's Standard File and Directory Set](https://docs.antora.org/antora/2.3/standard-directories/).
+It is maintained in the `docs/` directory of this repository.
 
-Once the docs are ready to be published, please open a PR including this repository in the [Quarkiverse Docs Antora playbook](https://github.com/quarkiverse/quarkiverse-docs/blob/main/antora-playbook.yml#L7). See an example [here](https://github.com/quarkiverse/quarkiverse-docs/pull/1)
+A sample chat application is available in [`samples/chat`](samples/chat).
 
-Your documentation will then be published to the <https://docs.quarkiverse.io/> website.
+## Contributors ✨
+
+Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
